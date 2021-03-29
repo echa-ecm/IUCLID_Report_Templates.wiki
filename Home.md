@@ -51,10 +51,9 @@ To update a common module follow these steps:
 * `git checkout main`
 * `git pull main`
 
-3. Switch to the relevant branch you are intending to work on. Each available branch corresponds to an existing module. E.g. switch to the common module for human health hazard assessment branch to work on the common module for toxicological endpoints named: ‘common_module_human_health_hazard_assessment.ftl’: 
+3. Switch to the relevant branch you are intending to work on. Each available branch corresponds to an existing module. E.g. switch to the common module for human health hazard assessment branch to work on the common module for toxicological endpoints named: `common_module_human_health_hazard_assessment.ftl`. To do this, open GIT Bash or the regular CMD command line, and type in the following command:
 
-To do this, open GIT Bash or the regular CMD command line, and type in the following command:
-git checkout <name of branch>
+* `git checkout <name of branch>`
 
 4. Make a pull request for this branch to double-check you have the latest changes made by other users to this branch
 
