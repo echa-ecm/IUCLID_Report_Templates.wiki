@@ -44,13 +44,24 @@ If you wish to make regulatory- or organisation- specific changes to the common 
 
 # How to update a common module in GIT
 To update a common module follow these steps:
-1.	Go to the ‘common_modules_ftls’ folder in your local directory
-2.	Switch to the relevant branch you are intending to work on. Each available branch corresponds to an existing module. E.g. switch to the common module for human health hazard assessment: 
-> com-mod/common_module_human_health_hazard_assessment
-3. Open GIT Bash or the regular CMD command line, and type in the following command:
-Git checkout <name of branch>
-4.	Work on the common module
-5. When finalised, **Commit** and **Push** your changes to the relevant branch
-> When committing, type in a subject and description of the commit
-6. When finished working on the branch, create a pull request under ‘common_modules_ftls’ and include a title, description and reviewer for your pull request
-> The Reviewer may comment on your commits, and request or make, changes. When the pull request is approved, the changes will be merged to the main branch and will be part of the series of common modules
+1.	Go to the ‘IUCLID_report_common_modules’ folder in your local directory
+
+2.	Ensure you are up to date with the latest changes made in the repository. Do this by checking out the main remote branch and making a pull request from this branch:
+
+* `git checkout main`
+* `git pull main`
+
+3. Switch to the relevant branch you are intending to work on. Each available branch corresponds to an existing module. E.g. switch to the common module for human health hazard assessment branch to work on the common module for toxicological endpoints named: ‘common_module_human_health_hazard_assessment.ftl’: 
+
+To do this, open GIT Bash or the regular CMD command line, and type in the following command:
+git checkout <name of branch>
+
+4. Make a pull request for this branch to double-check you have the latest changes made by other users to this branch
+
+* `git pull upstream <name of branch>`
+
+5. Work on the common module
+
+6. When finalised, Add, Commit and Push your changes to the relevant branch
+
+7. When finished working on the branch, create a pull request detailing the changes
